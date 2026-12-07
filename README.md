@@ -1,5 +1,4 @@
 ## Hi there 
-
 I'm a software engineering graduate learning python and web development.
 
 Software Engineering
